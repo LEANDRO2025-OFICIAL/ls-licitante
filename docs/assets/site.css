@@ -513,3 +513,6 @@ html.mov .guias { stroke-dasharray: 1; }
 @keyframes medir {
   from { transform: scaleX(0); }
 }
+.acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; }
+.ver-planos { color: var(--papel); }
+.contato .botao { margin-top: 1.5rem; }
