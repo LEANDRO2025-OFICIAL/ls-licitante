@@ -86,7 +86,7 @@
   const mostruario = document.querySelector('.mostruario');
   const folha = mostruario.querySelector('.folha-proposta');
   const tabela = folha.querySelector('.folha-itens');
-  const perfil = document.querySelector('.fundador-grade');
+  const perfil = document.querySelector('.autor-grade');
   const pautas = document.querySelector('.pautas');
   const efeitos = [];
   const contagens = new Map();
@@ -227,7 +227,7 @@
       });
     });
     document.querySelectorAll(
-      '[data-conta], .intro h2, .depois-tela h2, .etapa h3, .regua, .fundador-foto, .fundador-bio h3, .fundador-trajetoria dt'
+      '[data-conta], .intro h2, .depois-tela h2, .etapa h3, .regua, .autor-foto, .autor-bio h3, .autor-trajetoria dt'
     ).forEach(el => observador.observe(el));
     observador.observe(video);
     observador.observe(gravura.ownerSVGElement);
