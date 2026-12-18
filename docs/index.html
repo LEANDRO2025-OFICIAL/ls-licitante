@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LS Licitante: a plataforma da empresa que disputa licitações</title>
+<meta name="description" content="O LS Licitante é a plataforma feita só para empresas licitantes: encontra a licitação, lê o edital, monta a proposta, organiza a habilitação, prepara as peças e cobra os prazos, fase por fase da Lei 14.133/2021. Acesso por convite.">
+<meta name="theme-color" content="#0a5c52">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%278%27 fill=%27%230a5c52%27/%3E%3Ctext x=%2732%27 y=%2743%27 font-family=%27Georgia,serif%27 font-size=%2730%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23fff%27%3ELS%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/source-serif-4-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/movimento.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="barra">
+  <div class="miolo topo">
+    <a class="marca" href="./">LS Licitante</a>
+    <nav aria-label="Seções da página">
+      <ul>
+        <li><a href="#o-que-faz">Fases</a></li>
+        <li><a href="#proposta">Proposta</a></li>
+        <li><a href="#telas">Telas</a></li>
+        <li><a href="#limites">Limites</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><a href="en/" lang="en" hreflang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8"/><ellipse cx="10" cy="10" rx="3.5" ry="8"/><path d="M2 10H18"/></svg>English</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="abertura">
+  <div class="chamada">
+    <div class="abertura-fundo tem-video" aria-hidden="true">
+      <video class="abertura-video" muted loop playsinline preload="none" poster="assets/video/abertura-poster.jpg" tabindex="-1"><source src="assets/video/abertura.webm" type="video/webm"><source src="assets/video/abertura.mp4" type="video/mp4"></video>
+    </div>
+    <svg class="gravura" aria-hidden="true" focusable="false" viewBox="0 0 620 560" fill="none">
+      <defs>
+        <pattern id="hachura" width="4" height="4" patternUnits="userSpaceOnUse">
+          <path stroke="#bee4d2" stroke-width=".7" d="M0 0V4"/>
+        </pattern>
+        <linearGradient id="sombra" x2="0" y2="1">
+          <stop stop-color="#043831"/>
+          <stop offset="1" stop-color="#107267"/>
+        </linearGradient>
+        <linearGradient id="marfim" x2=".85" y2="1">
+          <stop stop-color="#fffef4"/>
+          <stop offset="1" stop-color="#d5e6d9"/>
+        </linearGradient>
+        <g id="via" stroke="#b9e2cf">
+          <path fill="url(#sombra)" d="M0 0H252V346H0Z"/>
+          <path fill="url(#hachura)" opacity=".64" d="M0 0H252V346H0Z"/>
+          <path d="M7 7H245V339H7Z"/>
+        </g>
+        <path id="cruz" d="M-7 0H7M0 -7V7"/>
+        <g id="gravura" stroke="currentColor" fill="none">
+          <g id="volta">
+            <ellipse rx="19" ry="40"/>
+            <ellipse rx="19" ry="40" transform="rotate(6)"/>
+            <ellipse rx="19" ry="40" transform="rotate(12)"/>
+            <ellipse rx="19" ry="40" transform="rotate(18)"/>
+            <ellipse rx="19" ry="40" transform="rotate(24)"/>
+          </g>
+          <use href="#volta" transform="rotate(30)"/>
+          <use href="#volta" transform="rotate(60)"/>
+          <use href="#volta" transform="rotate(90)"/>
+          <use href="#volta" transform="rotate(120)"/>
+          <use href="#volta" transform="rotate(150)"/>
+          <circle r="15"/><circle r="12"/><circle r="38"/>
+        </g>
+      </defs>
+      <g stroke="#c7ecdb" stroke-width=".9">
+        <path class="guias" pathLength="1" opacity=".48" d="M10 198 394 33M215 45 610 260M14 360 408 574M200 550 609 374M34 168 411 373M266 371 610 223"/>
+        <path opacity=".62" stroke-dasharray="3 5" d="M65 132V435M282 54V224M562 161V459M345 255V550"/>
+        <use href="#cruz" x="65" y="168"/><use href="#cruz" x="282" y="74"/>
+        <use href="#cruz" x="562" y="244"/><use href="#cruz" x="345" y="488"/>
+        <use href="#cruz" x="65" y="388"/><use href="#cruz" x="562" y="394"/>
+      </g>
+      <g transform="matrix(.86 -.37 .81 .44 65 168)">
+        <use class="via" href="#via" x="-180" y="191"/>
+        <use class="via" href="#via" x="-150" y="159"/>
+        <use class="via" href="#via" x="-120" y="127"/>
+        <use class="via" href="#via" x="-90" y="95"/>
+        <use class="via" href="#via" x="-60" y="64"/>
+        <use class="via" href="#via" x="-30" y="32"/>
+        <g class="via">
+          <path fill="url(#marfim)" stroke="#fffef4" stroke-width="2" d="M0 0H202L252 50V346H0Z"/>
+          <path fill="#a3bfaf" d="M202 0 195 57 252 50Z"/>
+          <path fill="#fffef4" stroke="#afc9bb" d="M202 0V50H252Z"/>
+          <g stroke="#0a5c52">
+            <path stroke-width="6" d="M24 32H108"/>
+            <path stroke-width="2" d="M24 44H84M24 67H228M24 310H228"/>
+            <path d="M24 71H228M24 315H228"/>
+            <path opacity=".75" stroke-width="2" d="M24 89H199M24 98H228M24 107H132M24 241H121M24 250H155M24 259H95"/>
+            <path fill="#0a5c52" d="M24 128H228V145H24Z"/>
+            <path stroke="#faf9ea" stroke-width="2" d="M32 136H80M132 136H147M166 136H183M198 136H220"/>
+            <path d="M24 145V215H228V145M123 145V215M156 145V215M191 145V215M24 162H228M24 180H228M24 197H228"/>
+            <path stroke-width="2" opacity=".72" d="M32 153H87M32 171H106M32 189H78M32 206H94M137 153H148M137 171H148M137 189H148M137 206H148M165 153H182M165 171H182M165 189H182M165 206H182M200 153H220M200 171H220M200 189H220M200 206H220"/>
+            <path stroke-width="4" d="M24 284H92"/>
+          </g>
+          <use href="#gravura" color="#0a5c52" stroke-width=".65" transform="translate(195 265) scale(.86)"/>
+        </g>
+      </g>
+    </svg>
+    <h1>Da licitação encontrada <span>à proposta</span> pronta, para a empresa que vende ao governo.</h1>
+    <p>O LS Licitante é a plataforma feita só para empresas licitantes. Encontra a licitação que combina com o seu ramo, lê o edital, ajuda a montar uma proposta com preço que se sustenta, organiza a habilitação, prepara as peças e cobra cada prazo, seguindo as fases da Lei 14.133/2021. Quem decide, assina e envia é a empresa.</p>
+    <ol class="ciclo" aria-label="As sete fases da licitação no art. 17 da Lei 14.133/2021 e o que a plataforma faz em cada uma">
+      <li><b>Preparatória</b><span>compras que o órgão deve repetir</span></li>
+      <li><b>Divulgação do edital</b><span>busca, alertas, auditoria e impugnação</span></li>
+      <li><b>Propostas e lances</b><span>preço por item e proposta em Word</span></li>
+      <li><b>Julgamento</b><span>exequibilidade e teto do estimado</span></li>
+      <li><b>Habilitação</b><span>checklist e certidões na data da sessão</span></li>
+      <li><b>Recursal</b><span>recurso e contrarrazões no prazo</span></li>
+      <li><b>Homologação</b><span>contrato, reequilíbrio e sanções</span></li>
+    </ol>
+    <div class="acoes">
+      <a class="botao" href="mailto:lslicitacoes22@gmail.com?subject=Convite%20para%20o%20LS%20Licitante"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="5" width="20" height="14" rx="1.5"/><path d="m3 6 9 7 9-7"/></svg>Pedir convite por e-mail</a>
+    </div>
+  </div>
+</div>
+
+<main id="conteudo" tabindex="-1">
+
+<section class="secao secao-primeira" data-secao="telas" aria-labelledby="t-problema">
+  <div class="miolo">
+    <figure class="tela sob-abertura" id="telas">
+      <span class="aviso-ficticio">Tela ilustrativa, dados fictícios</span>
+      <div class="janela">
+        <div class="janela-barra">
+          <b>LS Licitante</b>
+          <span>Início</span><span class="atual">Para você</span><span>Buscar</span><span>Alertas</span><span>Calendário</span><span>Funil</span>
+        </div>
+        <div class="janela-corpo">
+          <ul class="filtros" aria-label="Filtros aplicados">
+            <li>Ramo: material de limpeza</li><li>UF: MS, MT, GO</li><li>Modalidade: pregão eletrônico</li><li>Valor: até R$ 500 mil</li>
+          </ul>
+          <ul class="lista">
+            <li>
+              <div class="nota"><b>92</b><span>alta</span></div>
+              <div>
+                <h4>Aquisição de material de limpeza e higiene para as unidades escolares</h4>
+                <p class="dados"><span>Prefeitura de Município Exemplo (MS)</span><span>Pregão eletrônico</span><span>Estimado R$ 184.300,00</span></p>
+                <p class="motivo">Combina com "material de limpeza" e "higiene"; UF do seu perfil; modalidade que você acompanha.</p>
+              </div>
+              <div class="lado"><span class="selo-prazo">Prazo curto</span><br><span class="prazo">Encerra em 2 dias</span><br><span class="meta">11/12/2026, 9h</span></div>
+            </li>
+            <li>
+              <div class="nota nota-media"><b>64</b><span>média</span></div>
+              <div>
+                <h4>Registro de preços para copa, cozinha e descartáveis</h4>
+                <p class="dados"><span>Consórcio Intermunicipal Exemplo (MT)</span><span>Pregão eletrônico</span><span>Estimado R$ 96.750,00</span></p>
+                <p class="motivo">Combina com "descartáveis"; UF do seu perfil.</p>
+              </div>
+              <div class="lado"><span>Encerra em 9 dias</span><br><span class="meta">18/12/2026, 14h</span></div>
+            </li>
+            <li>
+              <div class="nota nota-baixa"><b>31</b><span>baixa</span></div>
+              <div>
+                <h4>Contratação de serviço de limpeza predial com fornecimento de insumos</h4>
+                <p class="dados"><span>Autarquia Estadual Exemplo (GO)</span><span>Concorrência</span><span>Valor não informado</span></p>
+                <p class="motivo">Combina só com "limpeza"; é serviço, e o seu perfil é de fornecimento.</p>
+              </div>
+              <div class="lado"><span>Encerra em 19 dias</span><br><span class="meta">28/12/2026, 10h</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <figcaption><strong>Para você.</strong> Cada licitação recebe uma nota de aderência de 0 a 100 e os motivos da nota. Âmbar aparece só para prazo.</figcaption>
+    </figure>
+
+    <div class="depois-tela">
+      <h2 id="t-problema">O edital existe, é público, e mesmo assim passa despercebido</h2>
+      <p class="abre">As compras públicas brasileiras são publicadas por milhares de órgãos: prefeituras, estados, autarquias, universidades. O PNCP reúne essas publicações, mas acompanhar o portal todos os dias, ler cada edital e montar a documentação pede uma equipe que a pequena empresa não tem.</p>
+      <p>O resultado é conhecido de quem licita: a oportunidade aparece quando o prazo já está no fim, ou o erro do edital só é percebido depois da proposta enviada.</p>
+      <p class="apoio">O LS Licitante atende só o lado da empresa. Não é ferramenta de órgão público e não tem módulo para a administração.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faixa" aria-label="O LS Licitante em números">
+  <div class="miolo faixa-grade">
+    <div class="num num-principal"><b class="n" data-conta>7</b><p>fases da licitação no art. 17 da Lei 14.133/2021, cada uma com apoio na plataforma.</p></div>
+    <div class="num"><b class="n" data-conta>8</b><p>dias úteis: prazo mínimo entre o edital e as propostas na compra de bens por menor preço (art. 55, I, a). Prazo curto ganha aviso.</p></div>
+    <div class="num"><b class="n" data-conta>3</b><p>dias úteis para impugnar antes da abertura e para apresentar razões de recurso (arts. 164 e 165, I). A plataforma calcula a data.</p></div>
+    <div class="num"><b class="n" data-conta>10</b><p>minutos de intervalo entre as leituras do PNCP.</p></div>
+  </div>
+</section>
+
+<section class="secao secao-clara" id="o-que-faz" aria-labelledby="t-faz">
+  <div class="miolo">
+    <div class="intro">
+      <h2 id="t-faz">Fase por fase: o que a lei pede e o que a plataforma entrega</h2>
+      <p class="texto apoio">A Lei 14.133/2021 organiza a licitação em sete fases, nesta ordem (art. 17). O edital pode pôr a habilitação antes das propostas e do julgamento (art. 17, § 1º), e a plataforma acompanha a ordem que o edital adotar. Tudo abaixo está na versão em produção, com acesso por convite.</p>
+    </div>
+
+    <div class="fases-grade">
+    <div class="fase-atual" aria-hidden="true"><span class="fa-rot">Fase</span><span class="fa-num">1</span><span class="fa-nome"></span></div>
+    <div class="etapas">
+      <span class="trilho" aria-hidden="true"></span>
+      <div class="etapa">
+        <div><h3>1. Preparatória</h3><p>O órgão planeja a compra. A empresa ainda não participa, mas já pode se preparar.</p></div>
+        <dl>
+          <dt>Compras previstas</dt><dd>Órgãos que costumam comprar o que a empresa vende e devem repetir a compra nos próximos meses.</dd>
+          <dt>Perfil e cofre da empresa</dt><dd>Ramo, estados de atuação e documentos de habilitação guardados com a data de validade.</dd>
+        </dl>
+      </div>
+      <div class="etapa">
+        <div><h3>2. Divulgação do edital</h3><p>O edital sai e corre o prazo mínimo até as propostas: 8 dias úteis na compra de bens e 10 dias úteis em serviços comuns e obras comuns de engenharia, quando o critério é menor preço ou maior desconto (art. 55, I, a, e II, a).</p></div>
+        <dl>
+          <dt>Para você e Buscar</dt><dd>Recomendações pelo ramo, com nota de aderência e motivo, e busca no PNCP por termos, frases e exclusões, com filtros de UF, município, modalidade e valor.</dd>
+          <dt>Alertas e calendário</dt><dd>Aviso quando surge licitação que casa com os critérios salvos e as datas de abertura de cada uma.</dd>
+          <dt>Auditoria de edital</dt><dd>Lê o PDF do edital (do PNCP, enviado ou colado) e aponta contradições, remissões erradas e exigências que merecem questionamento. Plano Profissional.</dd>
+          <dt>Esclarecimento e impugnação</dt><dd>Pedidos montados a partir de teses ligadas à cláusula do edital, com a data limite calculada (até 3 dias úteis antes da abertura, art. 164) e download em Word.</dd>
+          <dt>Concorrentes</dt><dd>Quem disputa o mesmo mercado, por CNPJ e nunca por CPF, com sanções do CEIS e do CNEP quando a chave da CGU está configurada.</dd>
+        </dl>
+      </div>
+      <div class="etapa">
+        <div><h3>3. Apresentação de propostas e lances</h3><p>A empresa registra a proposta no portal e disputa os lances no modo aberto, fechado ou combinado que o edital definir (art. 56).</p></div>
+        <dl>
+          <dt>Proposta</dt><dd>Itens do edital, preço por item, faixa de preços homologados, planilhas de custos e proposta comercial em Word. <a href="#proposta">Veja como funciona</a>.</dd>
+          <dt>Robô de lances</dt><dd>Só simulação e ensaio da disputa, para treinar a estratégia. A plataforma não envia lance real.</dd>
+        </dl>
+      </div>
+      <div class="etapa">
+        <div><h3>4. Julgamento</h3><p>O órgão classifica as propostas. Desclassifica a que tiver preço inexequível ou acima do orçamento estimado (art. 59, III) e pode negociar com o primeiro colocado (art. 61).</p></div>
+        <dl>
+          <dt>Alerta de exequibilidade</dt><dd>Avisa quando o preço fica muito abaixo do estimado e lembra de separar notas e composição de custos para provar que ele se sustenta.</dd>
+          <dt>Acima do estimado</dt><dd>Avisa quando o preço do item passa do valor estimado publicado.</dd>
+          <dt>Funil</dt><dd>Em que fase está cada licitação acompanhada.</dd>
+        </dl>
+      </div>
+      <div class="etapa">
+        <div><h3>5. Habilitação</h3><p>O órgão confere os documentos de quem ficou em primeiro lugar.</p></div>
+        <dl>
+          <dt>Checklist de habilitação</dt><dd>Extrai do edital os documentos exigidos e confere cada um com o cofre da empresa na data da sessão: em dia, vence antes, falta, conferir, e o que a microempresa ou empresa de pequeno porte pode regularizar depois (LC 123/2006, art. 43, § 1º). <a href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/demonstracoes.html#habilitacao">Ver demonstração</a>.</dd>
+          <dt>Declarações</dt><dd>Declarações usuais de habilitação geradas a partir dos dados da empresa.</dd>
+          <dt>Documentos e certidões</dt><dd>Guarda dos documentos e aviso antes do vencimento.</dd>
+        </dl>
+      </div>
+      <div class="etapa">
+        <div><h3>6. Recursal</h3><p>A intenção de recorrer é manifestada logo, na sessão, e as razões vêm em 3 dias úteis (art. 165, I, e § 1º, I).</p></div>
+        <dl>
+          <dt>Recurso e contrarrazões</dt><dd>Montados a partir de teses, com o prazo calculado e download em Word. Feriado estadual ou municipal deve ser conferido no calendário do órgão.</dd>
+        </dl>
+      </div>
+      <div class="etapa">
+        <div><h3>7. Homologação e contrato</h3><p>A autoridade adjudica o objeto e homologa a licitação (art. 71, IV). Depois, o vencedor é convocado para assinar o contrato no prazo do edital (art. 90).</p></div>
+        <dl>
+          <dt>Contratos e radar de prazos</dt><dd>Contratos firmados e as datas que vencem primeiro, em ordem.</dd>
+          <dt>Reequilíbrio econômico-financeiro</dt><dd>Pedido montado a partir dos dados do contrato, para revisão de quem assina.</dd>
+          <dt>Processo de sanção</dt><dd>Defesa e recurso ou reconsideração contra sanção aplicada.</dd>
+        </dl>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao proposta" id="proposta" aria-labelledby="t-proposta">
+  <div class="miolo">
+    <div class="mostruario">
+      <svg class="pautas" aria-hidden="true" focusable="false" viewBox="0 0 800 200" preserveAspectRatio="none" fill="none" stroke="currentColor">
+        <defs>
+          <path id="pauta" pathLength="1" d="M0 46C175 46 222 190 405 149S565 -76 800 -76"/>
+          <g id="pautas">
+            <use href="#pauta"/>
+            <use href="#pauta" transform="translate(0 6) scale(1 .94)"/>
+            <use href="#pauta" transform="translate(0 12) scale(1 .88)"/>
+            <use href="#pauta" transform="translate(0 18) scale(1 .82)"/>
+          </g>
+        </defs>
+        <use href="#pautas"/>
+        <use href="#pautas" transform="translate(0 65) scale(1 .69)"/>
+        <use href="#pautas" transform="translate(0 110) scale(1 .53)"/>
+      </svg>
+      <div class="intro">
+        <h2 id="t-proposta">A proposta, do custo ao documento</h2>
+        <p class="texto apoio">É na proposta que a licitação se ganha ou se perde. No LS Licitante ela é trabalho de várias etapas, e não um campo de preço.</p>
+      </div>
+
+      <div class="folha-proposta" aria-label="Ilustração da proposta comercial gerada em Word, com dados fictícios">
+        <span class="aviso-ficticio">Ilustração, dados fictícios</span>
+        <div class="folha">
+          <svg class="filigrana" aria-hidden="true" focusable="false" viewBox="-42 -42 84 84">
+            <use href="#gravura" stroke-width=".52"/>
+          </svg>
+          <p class="folha-dest">Ao(À) agente de contratação ou pregoeiro(a) da Prefeitura de Município Exemplo (MS)</p>
+          <p class="folha-tit">Proposta comercial</p>
+          <p class="folha-txt">Pregão eletrônico 00/2026. Objeto: aquisição de material de limpeza e higiene para as unidades escolares.</p>
+          <table class="itens folha-itens">
+            <thead><tr><th scope="col">Item</th><th scope="col">Marca</th><th scope="col" class="opc">Qtd.</th><th scope="col">Unitário</th><th scope="col">Total</th></tr></thead>
+            <tbody>
+              <tr><td>Água sanitária, 5 L</td><td>Marca A</td><td class="opc">2.400</td><td>R$ 12,60</td><td>R$ 30.240,00</td></tr>
+              <tr><td>Detergente neutro, 5 L</td><td>Marca B</td><td class="opc">1.800</td><td>R$ 10,71</td><td>R$ 19.278,00</td></tr>
+              <tr><td>Papel toalha interfolhado, fardo</td><td>Marca C</td><td class="opc">900</td><td>R$ 35,40</td><td>R$ 31.860,00</td></tr>
+            </tbody>
+          </table>
+          <p class="folha-txt"><strong>Valor global:</strong> R$ 81.378,00.</p>
+          <p class="folha-txt">Validade da proposta: <mark>[prazo conforme o edital]</mark>. Prazo e local de entrega: <mark>[conforme o edital]</mark>.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="etapas etapas-sem-trilho">
+      <div class="etapa">
+        <div><h3>Itens do edital</h3><p>O ponto de partida é o que o órgão publicou.</p></div>
+        <dl>
+          <dt>Itens do PNCP</dt><dd>A página da licitação traz cada item com quantidade, unidade e valor estimado. Quando o PNCP mostra só parte dos itens, a plataforma avisa.</dd>
+        </dl>
+      </div>
+      <div class="etapa">
+        <div><h3>Preço que se sustenta</h3><p>Do custo ao preço por unidade, com referência de mercado.</p></div>
+        <dl>
+          <dt>Calculadora do item</dt><dd>Parte do custo de compra e soma frete, tributos e margem. O preço sai por unidade e o total por item.</dd>
+          <dt>Faixa de preços homologados</dt><dd>Consulta preços já homologados para itens comparáveis e mostra quem mais vence aquele item. Com amostra pequena, a confiança aparece como baixa.</dd>
+          <dt>Exequibilidade e teto</dt><dd>Aviso quando o preço fica muito abaixo do estimado ou passa dele, situações que podem levar à desclassificação (art. 59, III).</dd>
+        </dl>
+      </div>
+      <div class="etapa">
+        <div><h3>Planilhas de custos</h3><p>Para quando o edital pede a composição do preço.</p></div>
+        <dl>
+          <dt>Serviços com mão de obra</dt><dd>Planilha de custos e formação de preços por posto de trabalho, com encargos, benefícios e tributos.</dd>
+          <dt>Obras e serviços de engenharia</dt><dd>BDI, orçamento analítico e sintético, curva ABC e confronto de cada item com a tabela SINAPI da CAIXA, lida no navegador.</dd>
+        </dl>
+      </div>
+      <div class="etapa">
+        <div><h3>Proposta comercial em Word</h3><p>O documento pronto para revisão e assinatura.</p></div>
+        <dl>
+          <dt>O que vem preenchido</dt><dd>Órgão, número da licitação, objeto, dados da empresa, itens com marca, preço unitário e total, e valor global.</dd>
+          <dt>O que fica marcado para completar</dt><dd>Validade da proposta, prazo e local de entrega, dados bancários e representante, sempre conforme o edital.</dd>
+          <dt>O envio</dt><dd>A empresa registra a proposta no portal indicado no edital. O LS Licitante não entra no portal em nome dela.</dd>
+        </dl>
+      </div>
+    </div>
+    <p class="texto apoio">Ainda não faz: os preços digitados não ficam salvos de uma visita para outra, então o documento deve ser baixado ao terminar; e a proposta ainda não separa itens por lote.</p>
+  </div>
+</section>
+
+<section class="secao" data-secao="telas" aria-labelledby="t-telas">
+  <div class="miolo">
+    <div class="intro">
+      <h2 id="t-telas">Três momentos do uso</h2>
+      <p class="texto apoio antes-telas">As figuras são desenhos em HTML feitos para esta página, com órgãos, valores e achados inventados. Não são capturas da plataforma.</p>
+    </div>
+
+    <figure class="tela">
+      <span class="aviso-ficticio">Tela ilustrativa, dados fictícios</span>
+      <div class="janela">
+        <div class="janela-barra"><b>LS Licitante</b><span class="atual">Licitação</span><span>Auditoria de edital</span><span>Peças</span></div>
+        <div class="janela-corpo detalhe">
+          <div>
+            <h4>Aquisição de material de limpeza e higiene para as unidades escolares</h4>
+            <p class="meta">Prefeitura de Município Exemplo (MS). Pregão eletrônico. <span class="prazo">Encerra em 2 dias.</span></p>
+            <table class="itens">
+              <caption class="meta">Itens publicados no PNCP</caption>
+              <thead><tr><th scope="col">Item</th><th scope="col" class="opc">Qtd.</th><th scope="col">Estimado (un.)</th><th scope="col">Seu preço</th><th scope="col" class="opc">% do estimado</th></tr></thead>
+              <tbody>
+                <tr><td>Água sanitária, 5 L</td><td class="opc">2.400</td><td>R$ 14,20</td><td>R$ 12,60</td><td class="opc">89%</td></tr>
+                <tr class="sel"><td>Detergente neutro, 5 L</td><td class="opc">1.800</td><td>R$ 21,00</td><td>R$ 10,71</td><td class="opc">51%</td></tr>
+                <tr><td>Papel toalha interfolhado, fardo</td><td class="opc">900</td><td>R$ 38,90</td><td>R$ 35,40</td><td class="opc">91%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="calc">
+            <h4>Calculadora do item</h4>
+            <p class="meta">Detergente neutro, 5 L</p>
+            <dl>
+              <dt>Custo de compra</dt><dd>R$ 8,50</dd>
+              <dt>Frete e entrega</dt><dd>R$ 0,60</dd>
+              <dt>Tributos (9%)</dt><dd>R$ 0,82</dd>
+              <dt>Margem (8%)</dt><dd>R$ 0,79</dd>
+              <dt class="total">Preço por unidade</dt><dd>R$ 10,71</dd>
+            </dl>
+            <p class="alerta"><strong>Alerta de exequibilidade.</strong> O preço está em 51% do valor estimado pelo órgão. Tenha notas de compra e planilha de custos prontas para demonstrar que o preço se sustenta.</p>
+          </div>
+        </div>
+      </div>
+      <figcaption><strong>Licitação.</strong> Os itens vêm do PNCP. A calculadora forma o preço por item e avisa quando ele fica muito abaixo do estimado, situação em que o órgão pode pedir comprovação.</figcaption>
+    </figure>
+
+    <figure class="tela">
+      <span class="aviso-ficticio">Tela ilustrativa, dados fictícios</span>
+      <div class="janela">
+        <div class="janela-barra"><b>LS Licitante</b><span>Licitação</span><span class="atual">Auditoria de edital</span><span>Peças</span></div>
+        <div class="janela-corpo auditoria">
+          <div>
+            <h4>Edital lido: <span data-conta>48</span> páginas</h4>
+            <ul class="resumo-aud">
+              <li><b>2</b>graves</li><li><b>3</b>médios</li><li><b>2</b>leves</li>
+            </ul>
+            <p class="meta nota-aud">Cada achado traz o trecho e a página, para conferência humana.</p>
+          </div>
+          <ul class="achados">
+            <li class="grave"><span class="grau">Grave</span><strong>Prazos de entrega divergentes</strong>
+              <p>O edital fala em 10 dias corridos; o termo de referência, em 30 dias. <q>entrega em até 10 (dez) dias corridos</q>, página 7, e <q>prazo de 30 (trinta) dias</q>, página 31.</p></li>
+            <li class="grave"><span class="grau">Grave</span><strong>Atestado com quantitativo acima do objeto</strong>
+              <p>A qualificação técnica pede atestado de 3.000 unidades de um item cujo total licitado é 1.800. Página 12.</p></li>
+            <li class="medio"><span class="grau">Médio</span><strong>Remissão a cláusula inexistente</strong>
+              <p>O item 9.4 remete ao "item 14.7 deste edital", que não existe; o edital termina no item 13. Página 15.</p></li>
+            <li><span class="grau">Leve</span><strong>Nome de outro município no preâmbulo</strong>
+              <p>Sinal de texto reaproveitado de outro processo. Página 1.</p></li>
+          </ul>
+        </div>
+      </div>
+      <figcaption><strong>Auditoria de edital.</strong> A leitura aponta contradições, remissões erradas e exigências que merecem pedido de esclarecimento ou impugnação. O achado é um ponto de partida: quem decide é a pessoa responsável pela proposta.</figcaption>
+    </figure>
+
+    <figure class="tela">
+      <span class="aviso-ficticio">Tela ilustrativa, dados fictícios</span>
+      <div class="janela">
+        <div class="janela-barra"><b>LS Licitante</b><span>Calendário</span><span class="atual">Funil e radar de prazos</span><span>Contratos</span></div>
+        <div class="janela-corpo">
+          <h4>O que vence primeiro</h4>
+          <p class="meta">Quatro licitações acompanhadas. A régua mostra quanto do prazo ainda resta.</p>
+          <ul class="radar">
+            <li class="curto"><span><strong>Material de limpeza e higiene</strong><br><span class="meta">Prefeitura de Município Exemplo (MS). Fase: proposta em preparo</span></span>
+              <span class="regua" role="img" aria-label="Resta pouco do prazo"><i class="f-12"></i></span>
+              <span class="quando"><span class="prazo">Encerra em 2 dias</span><br>11/12/2026, 9h</span></li>
+            <li class="curto"><span><strong>Gêneros alimentícios para merenda</strong><br><span class="meta">Câmara Municipal Exemplo (MS). Fase: documentos pendentes</span></span>
+              <span class="regua" role="img" aria-label="Resta pouco do prazo"><i class="f-20"></i></span>
+              <span class="quando"><span class="prazo">Encerra em 3 dias</span><br>12/12/2026, 8h30</span></li>
+            <li><span><strong>Copa, cozinha e descartáveis</strong><br><span class="meta">Consórcio Intermunicipal Exemplo (MT). Fase: em análise</span></span>
+              <span class="regua" role="img" aria-label="Resta mais da metade do prazo"><i class="f-58"></i></span>
+              <span class="quando">Encerra em 9 dias<br>18/12/2026, 14h</span></li>
+            <li><span><strong>Equipamentos de proteção individual</strong><br><span class="meta">Fundação Pública Exemplo (GO). Fase: em análise</span></span>
+              <span class="regua" role="img" aria-label="Resta quase todo o prazo"><i class="f-86"></i></span>
+              <span class="quando">Encerra em 21 dias<br>30/12/2026, 10h</span></li>
+          </ul>
+        </div>
+      </div>
+      <figcaption><strong>Radar de prazos.</strong> As licitações acompanhadas ficam em ordem de vencimento, com a fase do funil. Prazo curto ganha destaque em âmbar.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="secao secao-clara" id="arquitetura" aria-labelledby="t-arq">
+  <div class="miolo">
+    <div class="intro">
+      <h2 id="t-arq">Arquitetura em alto nível</h2>
+      <p class="texto">O LS Licitante é um produto comercial. Todo o código é privado; esta página descreve o funcionamento sem expor a implementação.</p>
+    </div>
+
+    <ol class="fluxo">
+      <li><b>PNCP</b><span>API pública de consulta, lida com espera crescente quando o portal limita as requisições.</span></li>
+      <li><b>Ingestão</b><span>A cada 10 minutos, converte cada compra em um registro normalizado.</span></li>
+      <li><b>Banco de dados</b><span>PostgreSQL com licitações, perfis de ramo e avisos.</span></li>
+      <li><b>Casamento e aderência</b><span>Lógica pura: recebe dados, devolve decisão e motivo.</span></li>
+      <li><b>Painel web</b><span>As telas descritas nesta página, mais contas e planos.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="secao" id="limites" aria-labelledby="t-limites">
+  <div class="miolo duas">
+    <div>
+      <h2 id="t-limites">Limites, ditos com clareza</h2>
+      <ul class="pontos">
+        <li><strong>Acesso por convite.</strong> O cadastro público está fechado. Para conhecer a plataforma, peça pelo e-mail.</li>
+        <li><strong>Fonte de dados: PNCP.</strong> O que o órgão não publicou no PNCP não aparece. Dados errados na origem chegam errados.</li>
+        <li><strong>Robô de lances só em simulação.</strong> A plataforma não envia lance real a nenhum portal. A disputa é feita pela empresa, no portal do órgão.</li>
+        <li><strong>Proposta sem envio automático.</strong> O documento sai em Word para revisão e assinatura; o registro no portal de compras é feito pela empresa.</li>
+        <li><strong>Licitações que abrem no mesmo dia ficam ocultas.</strong> As demais aparecem todas, com aviso quando o prazo é curto.</li>
+        <li><strong>IA erra.</strong> Auditoria de edital e minutas de peças precisam de conferência humana antes de qualquer uso.</li>
+        <li><strong>Nenhuma garantia de resultado.</strong> A plataforma organiza informação e prazos. Ganhar a licitação depende da proposta.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Segurança, em alto nível</h2>
+      <ul class="pontos">
+        <li>Senhas guardadas apenas como hash, com verificação em duas etapas disponível.</li>
+        <li>Limite de tentativas de login e política de segurança de conteúdo restritiva no navegador.</li>
+        <li>Segredos cifrados em repouso e conexão cifrada com o banco de dados.</li>
+        <li>Análise de concorrente restrita a CNPJ. A plataforma não pesquisa pessoas físicas.</li>
+        <li>Testes automatizados rodam a cada mudança no núcleo, que é privado.</li>
+        <li>Para relatar uma falha, siga o <a href="https://github.com/LEANDRO2025-OFICIAL/ls-licitante/blob/main/SECURITY.md">SECURITY.md</a>, por canal privado.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="secao secao-clara fundador" id="fundador" aria-labelledby="t-fundador">
+  <div class="miolo fundador-grade">
+    <h2 id="t-fundador">Quem está por trás</h2>
+    <div class="fundador-numeros">
+      <figure class="fundador-foto">
+        <img src="assets/img/fundador-400.webp" srcset="assets/img/fundador-400.webp 400w, assets/img/fundador-800.webp 800w" sizes="(min-width: 90rem) 32rem, (min-width: 60rem) 36vw, (min-width: 40rem) 33rem, 85vw" alt="Leandro Santos, fundador da LS AGI Brasil, de terno azul-marinho e braços cruzados em um escritório" width="400" height="600" loading="lazy" decoding="async">
+      </figure>
+      <div class="fundador-acervo">
+        <div class="fundador-numero">
+          <strong>R$ 69,1 mi</strong>
+          <span>de relevância na área pública, em 39 processos licitatórios do acervo</span>
+        </div>
+        <div class="fundador-numero">
+          <strong>R$ 72,6 mi</strong>
+          <span>em arremates na área privada, em 54 contratos</span>
+        </div>
+        <p class="fundador-fonte">Valores levantados pelo fundador. O detalhamento é apresentado em reunião.</p>
+      </div>
+    </div>
+    <div class="fundador-bio">
+      <h3>Feito por quem vive licitação dos dois lados</h3>
+      <p>A LS AGI Brasil foi fundada por <strong>Leandro Santos</strong>, especialista em contratação pública, com nove anos de atuação na área. Ele conduziu e instruiu processos licitatórios de grande porte do lado da administração e acompanha empresas na disputa e na execução de contratos. Os produtos nascem dessa prática: cada função responde a um problema que apareceu em processo real.</p>
+      <dl class="fundador-trajetoria">
+        <div>
+          <dt>Na administração pública</dt>
+          <dd>Funções de pregoeiro, agente de contratação, presidente de comissão de licitação e coordenador de compras e cotações. Contratações e suprimento na esfera federal, em unidade militar de suprimento, e depois em prefeituras e consórcios intermunicipais, com certames consorciados de grande porte, como gestão de frota e usina de asfalto. Elaboração de estudos técnicos preliminares, termos de referência e editais.</dd>
+        </div>
+        <div>
+          <dt>Ao lado das empresas</dt>
+          <dd>Montagem de propostas e documentos de habilitação, recursos e impugnações, e acompanhamento de contratos: aditivo, reajuste e reequilíbrio econômico-financeiro.</dd>
+        </div>
+        <div>
+          <dt>Ensino</dt>
+          <dd>Palestrante e coordenador técnico do 1º Congresso de Inovação e Transparência, em 2025, com o tema estudo técnico preliminar e termo de referência.</dd>
+        </div>
+        <div>
+          <dt>Formação</dt>
+          <dd>Graduação em Gestão Pública e Processos Gerenciais. Pós-graduação em Direito Público Licitatório (Faculdade Focus) e em Contabilidade, Auditoria e Gestão Tributária (Faculdade Estratego). Estágio em Aquisições, Licitações e Contratos (IEFEx, Exército Brasileiro) e Formação de Pregoeiros e Operadores de Pregão (ENAP). Mestrado em Gestão Pública e Liderança, com especialização em Ciências Políticas, e pós-graduação em Compliance, em andamento.</dd>
+        </div>
+      </dl>
+      <p class="links-fundador">
+        <a href="https://leandro2025-oficial.github.io/Site-Empresas/" rel="noopener">Assessoria para empresas licitantes</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<section class="contato" id="contato" aria-labelledby="t-contato">
+  <div class="miolo">
+    <h2 id="t-contato">Quer ver a plataforma funcionando?</h2>
+    <p>O acesso é por convite. Escreva dizendo o ramo da empresa e os estados em que atua, e combinamos uma demonstração.</p>
+    <p class="email"><a href="mailto:lslicitacoes22@gmail.com">lslicitacoes22@gmail.com</a></p>
+  </div>
+</section>
+<footer class="rodape">
+  <div class="miolo">
+    <span>LS Licitante, da LS AGI Brasil. O nome anterior do produto era LS Busca.</span>
+    <ul>
+      <li><a href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/">LS AGI Brasil</a></li>
+      <li><a href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/demonstracoes.html">Demonstrações dos módulos</a></li>
+      <li><a href="https://leandro2025-oficial.github.io/fiscalize/">CicloGov</a></li>
+      <li><a href="https://leandro2025-oficial.github.io/licitacao-14133/">licitacao-14133</a></li>
+      <li><a href="en/" lang="en" hreflang="en">English</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
