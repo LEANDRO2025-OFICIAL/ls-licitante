@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LS Licitante plans and prices: pay only for the modules you use</title>
+<meta name="description" content="Search, Participation, Legal and the Complete platform of LS Licitante, with a launch price guaranteed for 12 months. See what is ready, what is in development and what it costs.">
+<meta name="theme-color" content="#0d2748">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%278%27 fill=%27%230d2748%27/%3E%3Ctext x=%2732%27 y=%2743%27 font-family=%27Georgia,serif%27 font-size=%2730%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23d4a94a%27%3ELS%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/source-serif-4-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/planos.css">
+<script src="../assets/planos.js" defer></script>
+</head>
+<body class="planos">
+<a class="pular" href="#conteudo">Skip to content</a>
+
+<header class="barra">
+  <div class="miolo topo">
+    <a class="marca" href="./">LS Licitante</a>
+    <nav aria-label="Page sections">
+      <ul>
+        <li><a href="#prices">Prices</a></li>
+        <li><a href="#modules">Modules</a></li>
+        <li><a href="#replaces">Comparison</a></li>
+        <li><a href="#consultant">Consultant</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="../planos.html" lang="pt-BR" hreflang="pt-BR"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8"/><ellipse cx="10" cy="10" rx="3.5" ry="8"/><path d="M2 10H18"/></svg>Português</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="pl-abertura no-escuro" aria-labelledby="t-abre">
+  <div class="pl-abertura-grade">
+    <div>
+      <h1 id="t-abre">Each module you hire works on one stage of the tender.</h1>
+      <span class="pl-regua" aria-hidden="true"></span>
+      <p class="sub">LS Licitante finds the tenders in your line of business, helps build the bid, organizes qualification documents and prepares legal filings, following Brazil's Law 14,133/2021. You start with Search and add only what you need. Launch price guaranteed for 12 months.</p>
+      <div class="acoes-pl">
+        <a class="btn-ouro" href="https://ls-busca-production.up.railway.app/apresentacao" rel="noopener">Sign up and try it</a>
+        <a href="#precos">See the price table</a>
+      </div>
+      <p class="pl-nota">Sign-up and Pix payment happen inside the app. The company always decides, signs and submits.</p>
+    </div>
+
+    <form class="montador" id="montador" aria-labelledby="t-monta">
+      <h2 id="t-monta">Build your plan</h2>
+      <p class="dica">Tick the modules. The total is monthly and uses the launch price.</p>
+      <fieldset>
+        <legend>Plan modules</legend>
+        <label class="escolha travada" for="m-busca">
+          <input type="checkbox" id="m-busca" checked disabled data-lanc="297" data-cheio="497">
+          <b>Search</b><span class="valor">R$ 297<em>R$ 497</em></span>
+          <small>Required base in every plan</small>
+        </label>
+        <label class="escolha" for="m-part">
+          <input type="checkbox" id="m-part" data-lanc="997" data-cheio="1497">
+          <b>Participation</b><span class="valor">R$ 997<em>R$ 1,497</em></span>
+          <small>Bid, qualification, spreadsheets and bidding</small>
+        </label>
+        <label class="escolha" for="m-jur">
+          <input type="checkbox" id="m-jur" data-lanc="697" data-cheio="997">
+          <b>Legal</b><span class="valor">R$ 697<em>R$ 997</em></span>
+          <small>Challenges, appeals, counter-arguments and more</small>
+        </label>
+        <label class="escolha travada" for="m-gest">
+          <input type="checkbox" id="m-gest" checked disabled>
+          <b>Post-award management</b><span class="valor zero">R$ 0</span>
+          <small>Included at no cost while in development</small>
+        </label>
+      </fieldset>
+      <div class="total" aria-live="polite">
+        <div class="linha-total">
+          <span class="grande"><span id="t-lanc">R$ 297</span> <small>per month</small></span>
+          <span class="cheio">Full price <s id="t-cheio">R$ 497</s></span>
+        </div>
+        <span class="economia" id="t-eco-box">You pay <span id="t-eco">R$ 200</span> less per month</span>
+        <p class="combo" id="t-combo" hidden>With Search, Participation and Legal, the Complete platform (R$ 1,997 per month) bundles the same modules and also covers post-award management.</p>
+      </div>
+      <a class="btn-ouro escuro" href="https://ls-busca-production.up.railway.app/apresentacao" rel="noopener">Sign up and try it</a>
+      <p class="pe">Amounts in Brazilian reais, per month. Launch price guaranteed for 12 months.</p>
+    </form>
+  </div>
+</section>
+
+<main id="conteudo" tabindex="-1">
+
+<section class="pl-secao" id="precos" aria-labelledby="t-precos">
+  <div class="miolo">
+    <h2 id="t-precos">Four options, all with a monthly price and no fine print</h2>
+    <p class="intro-pl">The launch price is locked for 12 months for those who sign up now. After that, the full price applies. Search is the base: the other modules add to it.</p>
+    <table class="livro">
+      <caption>Monthly price in Brazilian reais, per module</caption>
+      <thead><tr><th scope="col">Module</th><th scope="col">Launch, guaranteed for 12 months</th><th scope="col">Full price</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Search<small>Required base. Finds tenders in your line of business.</small></th><td class="lanc" data-r="Launch">R$ 297 <small>per month</small></td><td class="cheio" data-r="Full price"><s>R$ 497</s> <small>per month</small></td></tr>
+        <tr><th scope="row">Participation<small>Adds to Search. Prepares the bid.</small></th><td class="lanc" data-r="Launch">R$ 997 <small>per month</small></td><td class="cheio" data-r="Full price"><s>R$ 1,497</s> <small>per month</small></td></tr>
+        <tr><th scope="row">Legal<small>Adds to Search. Prepares the filings.</small></th><td class="lanc" data-r="Launch">R$ 697 <small>per month</small></td><td class="cheio" data-r="Full price"><s>R$ 997</s> <small>per month</small></td></tr>
+        <tr class="destaque"><th scope="row">Complete platform<span class="selo ouro">All together</span><small>Search, Participation, Legal and post-award management.</small></th><td class="lanc" data-r="Launch">R$ 1,997 <small>per month</small></td><td class="cheio" data-r="Full price"><s>R$ 3,497</s> <small>per month</small></td></tr>
+        <tr><th scope="row">Post-award management<span class="selo">In development</span><small>Contracts and commitments already work; the rest is being built.</small></th><td class="lanc" data-r="Launch">R$ 0</td><td class="cheio" data-r="Full price">Included at no cost while in development</td></tr>
+      </tbody>
+    </table>
+    <p class="pl-garantia">A launch price guaranteed for 12 months means your monthly fee does not rise in that period. Payment is by Pix, inside the app.</p>
+  </div>
+</section>
+
+<section class="pl-secao alt" id="modulos" aria-labelledby="t-mod">
+  <div class="miolo">
+    <h2 id="t-mod">What each module does today, and what it does not do yet</h2>
+    <p class="intro-pl">We separate what already works from what is in development. You pay only for what is in the first list.</p>
+
+    <div class="modulo">
+      <div>
+        <h3>Search</h3>
+        <p class="preco-mod">R$ 297 per month at launch</p>
+        <p class="resumo">Shows the tenders that match the company's line of business, with a score and reasons.</p>
+      </div>
+      <div class="listas">
+        <div><h4>Ready today</h4><ul>
+          <li>Tender search across public portals, with filters</li>
+          <li>Company line of business and a fit score from 0 to 100, with reasons</li>
+          <li>Alerts for new tenders</li>
+          <li>Competitor analysis by CNPJ (tax ID)</li>
+          <li>Board of large tenders</li>
+        </ul></div>
+        <div class="dev"><h4>In development</h4><ul>
+          <li>Ready-made niche catalog to pick from</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <div class="modulo">
+      <div>
+        <h3>Participation</h3>
+        <p class="preco-mod">R$ 997 per month at launch</p>
+        <p class="resumo">From notice to session: bid, documents, spreadsheets, deadlines and bid practice.</p>
+      </div>
+      <div class="listas">
+        <div><h4>Ready today</h4><ul>
+          <li>Itemized commercial bid, with calculator</li>
+          <li>Qualification checklist and financial statement expiry</li>
+          <li>Labor-cost spreadsheet (dedicated labor) and works spreadsheet with BDI and SINAPI</li>
+          <li>Tender notice audit</li>
+          <li>Tender pipeline, deadlines and calendar</li>
+          <li>Bid simulation and bid copilot</li>
+          <li>Certificate validity tracking, with expiry alerts</li>
+        </ul></div>
+        <div class="dev"><h4>In development</h4><ul>
+          <li>Automatic bid submission, in testing (homologation)</li>
+          <li>Price feasibility worksheet to attach to the bid</li>
+          <li>Automatic certificate lookup</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <div class="modulo">
+      <div>
+        <h3>Legal</h3>
+        <p class="preco-mod">R$ 697 per month at launch</p>
+        <p class="resumo">Filings with templates, legal arguments and citation checks. The company reviews and signs.</p>
+      </div>
+      <div class="listas">
+        <div><h4>Ready today</h4><ul>
+          <li>Challenges to the notice and clarification requests</li>
+          <li>Appeals and counter-arguments</li>
+          <li>Complaint template for the Court of Accounts</li>
+          <li>Rebalancing requests and sanction defense</li>
+          <li>Case-law base and citation checks</li>
+        </ul></div>
+        <div class="dev"><h4>In development</h4><ul>
+          <li>Writ of mandamus with injunction request</li>
+          <li>Checklist of documents to attach to each filing</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <div class="modulo">
+      <div>
+        <h3>Post-award management</h3>
+        <p class="preco-mod">No cost while in development</p>
+        <p class="resumo">After winning, follow the contract.</p>
+      </div>
+      <div class="listas">
+        <div><h4>Ready today</h4><ul>
+          <li>Contract register, term and balance</li>
+          <li>Budget commitments (empenhos)</li>
+        </ul></div>
+        <div class="dev"><h4>In development</h4><ul>
+          <li>Price registration records with balance per item</li>
+          <li>Invoices with payment status</li>
+          <li>Deliveries and deadlines</li>
+          <li>Amendments with history and legal limits</li>
+          <li>Price adjustment and rebalancing control</li>
+          <li>Late-payment notice</li>
+        </ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pl-secao" id="substitui" aria-labelledby="t-subst">
+  <div class="miolo">
+    <h2 id="t-subst">What LS Licitante replaces in your routine</h2>
+    <p class="intro-pl">The platform does not replace the company's decision. It removes repetitive work that today needs dedicated staff or one-off hiring.</p>
+    <table class="compara">
+      <caption>Comparison between the current routine and using LS Licitante</caption>
+      <thead><tr><th scope="col">Task</th><th scope="col">The way it is done today</th><th scope="col">With LS Licitante</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Tender department</th><td data-r="Today">A person or team that checks portals every day and tracks deadlines in a spreadsheet.</td><td data-r="With the platform">Search with alerts, pipeline, deadlines and calendar in one place.</td></tr>
+        <tr><th scope="row">Analyst hours</th><td data-r="Today">Reading the notice, checking requirements and assembling the bid and qualification by hand.</td><td data-r="With the platform">Notice audit, itemized bid and qualification checklist ready for review.</td></tr>
+        <tr><th scope="row">One-off legal opinion</th><td data-r="Today">Each challenge, appeal or counter-argument is hired separately, and the clock keeps running.</td><td data-r="With the platform">Filings with templates and arguments, citation checks and a deadline radar, for the company or its lawyer to review.</td></tr>
+        <tr><th scope="row">Bid practice</th><td data-r="Today">The company finds its price floor during the session.</td><td data-r="With the platform">Bid simulation and copilot, with a feasibility ruler.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="pl-secao alt" id="consultor" aria-labelledby="t-cons">
+  <div class="miolo">
+    <h2 id="t-cons">Consultant plan: one setup, many CNPJs</h2>
+    <div class="consultor-grade">
+      <div>
+        <p>For those who advise bidding companies and want to follow all of them on one platform, each with its own CNPJ.</p>
+        <ul>
+          <li>Minimum of 3 CNPJs.</li>
+          <li>The consultant's own CNPJ is required and counts among the 3.</li>
+          <li>Discount from the 10th CNPJ.</li>
+          <li>Setup paid once, plus the monthly fee per CNPJ.</li>
+          <li>Launch price guaranteed for 12 months.</li>
+        </ul>
+        <p class="cta-p"><a class="btn-ouro escuro" href="https://ls-busca-production.up.railway.app/apresentacao" rel="noopener">Sign up and try it</a></p>
+      </div>
+      <div class="mini-livro">
+        <dl>
+          <dt>Setup, one time</dt><dd>R$ 1,997<s>full R$ 2,997</s></dd>
+          <dt>Per CNPJ, per month</dt><dd>R$ 997<s>full R$ 1,497</s></dd>
+        </dl>
+        <p class="exemplo">Example with 3 CNPJs at launch: R$ 1,997 setup and R$ 2,991 per month (3 x R$ 997).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pl-secao" id="seguranca" aria-labelledby="t-seg">
+  <div class="miolo">
+    <h2 id="t-seg">Security: what protects your company and who answers for what</h2>
+    <div class="seguro">
+      <div><h3>Plan access, checked on the server</h3><p>Every action and page checks that your plan includes the feature. If the check fails, access is denied.</p></div>
+      <div><h3>Payment confirmed by the provider</h3><p>Access is released only when the Pix payment is confirmed by a signed notice from the payment provider, and lasts 30 days per payment.</p></div>
+      <div><h3>Bids are the company's decision</h3><p>The robot simulates and suggests. Automatic bid submission is in testing (homologation) and stays closed in production. Whoever represents the company in the session decides and answers for the bid.</p></div>
+      <div><h3>Filings reviewed by people</h3><p>Templates and arguments speed up drafting, and citation checks flag what needs verifying. The company or its lawyer reviews and signs before filing.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pl-secao alt" id="perguntas" aria-labelledby="t-faq">
+  <div class="miolo">
+    <h2 id="t-faq">Frequently asked questions</h2>
+    <div class="perguntas">
+      <details><summary>Is the contract monthly?</summary><div class="resp"><p>Yes. Prices are monthly and access lasts 30 days per Pix payment. There is no minimum term. The launch price is guaranteed for 12 months.</p></div></details>
+      <details><summary>How do I cancel?</summary><div class="resp"><p>Just do not renew. Access continues until the end of the period already paid. You can come back later, and the launch price stays guaranteed only while the subscription is active within the 12 months.</p></div></details>
+      <details><summary>What about my data and the LGPD (Brazil's data protection law)?</summary><div class="resp"><p>Tenders come from public portals. Your company data (line of business, documents, bids) is used to provide the service to you. Requests about personal data, such as access and deletion, are made inside the app.</p></div></details>
+      <details><summary>Who answers for a bid?</summary><div class="resp"><p>The company. The platform offers bid simulation and a bid copilot, and automatic submission is still in testing (homologation). Each bid is the decision of whoever represents the company in the session.</p></div></details>
+      <details><summary>Do I have to hire every module?</summary><div class="resp"><p>No. Search is required, and Participation and Legal are added if they make sense for you. The Complete platform bundles everything at a single price.</p></div></details>
+      <details><summary>Can I try it before paying?</summary><div class="resp"><p>You create an account and explore the app. Hiring, with Pix, is done inside it.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato" aria-labelledby="t-contato">
+  <div class="miolo">
+    <h2 id="t-contato">Start with Search and see the first tender in your line of business.</h2>
+    <p>Sign-up takes a few minutes. Hiring and Pix payment happen inside the app.</p>
+    <a class="btn-ouro" href="https://ls-busca-production.up.railway.app/apresentacao" rel="noopener">Sign up and try it</a>
+  </div>
+</section>
+</main>
+<footer class="rodape">
+  <div class="miolo">
+    <span>LS Licitante, by LS AGI Brasil.</span>
+    <ul>
+      <li><a href="./">Home page</a></li>
+      <li><a href="../planos.html" lang="pt-BR" hreflang="pt-BR">Português</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
